@@ -6,5 +6,4 @@ public class QuickLinkBlock : BlockData
     [Display(Name = "Title", Description = "Enter the title for the quick link",order = 10)]
     public virtual string Title { get; set; }
 
-    //to do remove debug
 }
