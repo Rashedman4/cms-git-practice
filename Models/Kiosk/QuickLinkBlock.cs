@@ -7,4 +7,8 @@ public class QuickLinkBlock : BlockData
     public virtual string Title { get; set; }
     [Display(Name = "Icon", Order = 20)]
     public virtual string Icon { get; set; }
+
+        [Display(Name = "Link URL", Order = 20)]
+    public virtual string Url { get; set; }
+
 }
