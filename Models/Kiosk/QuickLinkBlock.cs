@@ -5,5 +5,6 @@ public class QuickLinkBlock : BlockData
 {
     [Display(Name = "Title", Description = "Enter the title for the quick link",order = 10)]
     public virtual string Title { get; set; }
-
+    [Display(Name = "Icon", Order = 20)]
+    public virtual string Icon { get; set; }
 }
